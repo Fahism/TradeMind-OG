@@ -7,7 +7,7 @@
 ### The Ultimate Trading Journal & Psychology Analytics Platform
 
 [![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Visit_App-B49CFF?style=for-the-badge)](https://trademind-taupe.vercel.app/)
-[![Download APK](https://img.shields.io/badge/📱_Android-Download_APK-00C853?style=for-the-badge)](https://drive.google.com/file/d/1853ADkvwuVkIf7dcIUK3sUFHAJyBr-Au/view?usp=drive_link)
+[![Download APK](https://img.shields.io/badge/📱_Android-Download_APK-00C853?style=for-the-badge)](https://drive.google.com/file/d/124L90A4x0w73A1SLSfY-F5yYZqQnf7M4/view?usp=sharing)
 
 <br/>
 
@@ -117,7 +117,7 @@ Works on any device with a modern browser!
 ---
 
 ### 📲 Android App
-**[Download APK](https://drive.google.com/file/d/1853ADkvwuVkIf7dcIUK3sUFHAJyBr-Au/view?usp=drive_link)**
+**[Download APK](https://drive.google.com/file/d/124L90A4x0w73A1SLSfY-F5yYZqQnf7M4/view?usp=sharing)**
 
 1. Download the APK from Google Drive
 2. Enable "Install from unknown sources" on your device
